@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="tonal" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Agnieszka Pasieka: platform engineer for Google Cloud teams</title>
+<meta name="description" content="Cloud platform engineer building Terraform, Crossplane and ArgoCD setups on Google Cloud, with policy checks that run before merge.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Agnieszka Pasieka: platform engineer for Google Cloud teams">
+<meta property="og:description" content="Terraform, Crossplane, Kubernetes and ArgoCD on Google Cloud, with policy checks before merge.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f8f8f8">
+<link rel="canonical" href="https://agapasieka.github.io/resume/about.html">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Instrument+Sans:wdth,wght@75..100,400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #f8f8f8; --p-surface: #eeeeee; --p-ink: #0a0a0a; --p-muted: #6a6a6a;
+  --p-accent: #1f6b3a; --p-accent-ink: #ffffff; --p-action: #1f6b3a; --p-action-ink: #ffffff;
+  --p-inv-bg: #0a0a0a; --p-inv-surface: #171717; --p-inv-ink: #f8f8f8; --p-inv-muted: #939393;
+  --p-inv-accent: #1f6b3a; --p-inv-accent-ink: #ffffff; --p-inv-action: #1f6b3a; --p-inv-action-ink: #ffffff;
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-text: "Instrument Sans", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.012em;
+  --display-tracking-xl: -0.016em;
+}
+</style>
+<link rel="stylesheet" href="assets/ui/base.css">
+<link rel="stylesheet" href="assets/ui/diff-review/fragment.css">
+<link rel="stylesheet" href="assets/ui/terminal-run/fragment.css">
+<link rel="stylesheet" href="assets/ui/toggles/fragment.css">
+<link rel="stylesheet" href="assets/ui/pipeline-board/fragment.css">
+<link rel="stylesheet" href="assets/ui/apps/fragment.css">
+<link rel="stylesheet" href="assets/ui/integrations/fragment.css">
+<link rel="stylesheet" href="assets/ui/checklist/fragment.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+<style>
+  /* page CSS: inside visuals only */
+  #checks .panel, #delivery .panel { --p-h: 336px; }
+  @media (min-width: 640px) and (max-width: 1023px) { #checks .panel, #delivery .panel { --p-h: clamp(336px, 100svh - 600px, 600px); } }
+  @media (max-width: 639px) { #checks .panel, #delivery .panel { --p-h: 380px; } }
+  #certifications .frame { --ratio: 84%; }
+  @media (min-width: 1024px) and (max-width: 1279px) { #certifications .frame { --ratio: 112%; } }
+  @media (min-width: 640px) and (max-width: 1023px) { #delivery .panel { --p-h: clamp(336px, 100svh - 460px, 680px); } }
+  @media (max-width: 639px) { #delivery .panel { --p-h: 564px; } #certifications .frame { --ratio: 128%; } #experience .frame { --ratio: 190%; } }
+  @media (min-width: 640px) and (max-width: 1023px) { .footer--dark .footer__mark { font-size: clamp(48px, 9vw, 80px); } }
+  @media (min-width: 640px) { #experience .frame { --ratio: 84%; } }
+  @media (min-width: 640px) and (max-width: 1023px) {
+    #experience .frame { --ratio: 38%; }
+  }
+</style>
+</head>
+<body>
+<!-- type: service (site-kind other): a cloud platform engineer's "hire me" page beside the CV (index.html)
+     deal: hero split, nav nav-centre, close close-photo re-dealt to the close-word head row without the name
+     (no photograph to show, sections.md section 2), footer footer-dark, rhythm space, buttons tonal, mark wordmark,
+     grounds none (kind other), palette mint-pink-accounts, type instrument-serif (hanken and outfit, the first two, failed hero-lines: 4 lines at 45 characters), radius soft
+     moments: word-highlight in #background (the statement)
+     sections: hero, checks (2 cards, 1 screen), background (statement), delivery (2 cards), experience (roles + tools), certifications (split), footer.closing -->
+<header class="nav nav--centre">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top">Agnieszka Pasieka</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item">
+        <a class="nav__link" href="#checks">Checks <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-3">
+              <p class="t-label">Checks before merge</p>
+              <a href="#checkov">Checkov policies<span>Labels, deletion protection, HA</span></a>
+              <a href="#merge-gate">Terraform merge gate<span>Claude scores every plan</span></a>
+            </div>
+            <div class="menu-col span-3">
+              <p class="t-label">Delivery on GKE</p>
+              <a href="#kyverno">Kyverno guards<span>Crossplane through approved claims</span></a>
+              <a href="#argocd">ArgoCD delivery<span>ApplicationSets route each service</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#background">Background</a></div>
+      <div class="nav__item"><a class="nav__link" href="#delivery">Delivery</a></div>
+      <div class="nav__item"><a class="nav__link" href="#experience">Experience</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="nav__link" href="index.html">CV</a>
+      <a class="btn btn--primary" href="mailto:agi.pasieka@outlook.com">Email Agnieszka</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top" data-ui-still>
+  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-5">
+        <h1 id="hero-h">Platform engineer for Google Cloud teams</h1>
+        <p class="hero__lead">I build the Terraform, Crossplane and ArgoCD setups that product teams deploy through, with policy checks that run before merge. Cloud Platform Engineer at Prolific since November 2024.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="mailto:agi.pasieka@outlook.com">Email Agnieszka<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="index.html">Read the CV</a></div>
+      </div>
+      <div class="hero__media frame frame--split span-6 start-7" role="img" aria-label="A Terraform pull request moving a Cloud SQL instance to a new region, flagged high risk by the Claude merge gate">
+        <div class="stage stage--fade-b">
+          <div class="at-corner fit" style="--fit-max:520px;--ax:max(32px, 50% - 260px);--ay:48px;--ay-sm:24px">
+            <div class="ui ui-panel ui-diff" data-ui="diff-review">
+              <div class="ui-diff__head">
+                <svg class="ui-icon ui-diff__fold" viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 6.25 3.5 3.5 3.5-3.5"/></svg>
+                <span class="ui-diff__tool" aria-hidden="true"><img data-icon="terraform" src="assets/icons/terraform.svg" alt=""></span>
+                <span class="ui-diff__repo">infra/gcp</span><i class="ui-diff__slash" aria-hidden="true">/</i>
+                <span class="ui-diff__path"><span class="ui-diff__dir">cloudsql/</span><b>main.tf</b></span>
+                <span class="ui-spacer"></span>
+                <span class="ui-diff__stat"><b class="is-add"><span class="ui-diff__was">+2</span><span class="ui-diff__now">+3</span></b><b class="is-del"><span class="ui-diff__was">&minus;2</span><span class="ui-diff__now">&minus;3</span></b><span class="ui-diff__bar" aria-hidden="true"><i class="is-add"></i><i class="is-add"></i><i class="is-add"></i><i class="is-del"></i><i class="is-del"></i></span></span>
+              </div>
+              <div class="ui-diff__hunk"><span>@@ -8,10 +8,10 @@</span></div>
+              <div class="ui-diff__lines">
+                <div class="ui-diff__ln"><i>8</i><i>8</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span>name             = <span class="s">"app-db"</span></span></div>
+                <div class="ui-diff__ln is-del"><i>9</i><i></i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span>region           = <mark class="ui-diff__w"><span class="s">"europe-west1"</span></mark></span></div>
+                <div class="ui-diff__ln is-add"><i></i><i>9</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span>region           = <mark class="ui-diff__w"><span class="s">"europe-west2"</span></mark></span></div>
+                <div class="ui-diff__ln is-target" data-diff-target><i>10</i><i>10</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span>deletion_protection = <mark class="ui-diff__w"><span class="k">false</span></mark></span></div>
+                <div class="ui-diff__sug" data-diff-sug><div class="ui-diff__ln is-add"><i></i><i>10</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span>deletion_protection = <mark class="ui-diff__w"><span class="k">true</span></mark></span></div></div>
+                <div class="ui-diff__thread">
+                  <div class="ui-diff__by">
+                    <span class="ui-avatar" data-tone="2">AI</span>
+                    <span class="ui-diff__name">Claude risk check</span>
+                    <span class="ui-diff__time">1m</span>
+                    <span class="ui-spacer"></span>
+                    <span class="ui-diff__act" data-diff-act>
+                      <button class="ui-btn ui-btn--sm ui-diff__apply" type="button" tabindex="-1" data-diff-apply><span class="ui-diff__lbl">Apply suggestion</span><i class="ui-diff__spin" aria-hidden="true"></i></button>
+                      <span class="ui-chip ui-diff__done"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.4 2.6 2.6L12 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Applied</span>
+                    </span>
+                  </div>
+                  <div class="ui-diff__msg">High risk: a new <code>region</code> replaces this instance. Merge waits for Cloud Platform approval.</div>
+                </div>
+                <div class="ui-diff__ln"><i>11</i><i>11</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span>settings {</span></div>
+                <div class="ui-diff__ln is-del"><i>12</i><i></i><span class="ui-diff__code" data-i="2"><span class="ui-diff__ind">    </span>tier              = <mark class="ui-diff__w"><span class="s">"db-custom-2-7680"</span></mark></span></div>
+                <div class="ui-diff__ln is-add"><i></i><i>12</i><span class="ui-diff__code" data-i="2"><span class="ui-diff__ind">    </span>tier              = <mark class="ui-diff__w"><span class="s">"db-custom-4-15360"</span></mark></span></div>
+                <div class="ui-diff__ln"><i>13</i><i>13</i><span class="ui-diff__code" data-i="2"><span class="ui-diff__ind">    </span>availability_type = <span class="s">"REGIONAL"</span></span></div>
+                <div class="ui-diff__ln"><i>14</i><i>14</i><span class="ui-diff__code" data-i="2"><span class="ui-diff__ind">    </span>backup_configuration {</span></div>
+                <div class="ui-diff__ln"><i>15</i><i>15</i><span class="ui-diff__code" data-i="3"><span class="ui-diff__ind">      </span>point_in_time_recovery_enabled = <span class="k">true</span></span></div>
+                <div class="ui-diff__ln"><i>16</i><i>16</i><span class="ui-diff__code" data-i="2"><span class="ui-diff__ind">    </span>}</span></div>
+                <div class="ui-diff__ln"><i>17</i><i>17</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span>}</span></div>
+                <div class="ui-diff__ln"><i>18</i><i>18</i><span class="ui-diff__code" data-i="0">}</span></div>
+                <div class="ui-diff__ln"><i>19</i><i>19</i><span class="ui-diff__code" data-i="0"></span></div>
+                <div class="ui-diff__ln"><i>20</i><i>20</i><span class="ui-diff__code" data-i="0"><span class="k">resource</span> <span class="s">"google_sql_database"</span> <span class="s">"app"</span> {</span></div>
+                <div class="ui-diff__ln"><i>21</i><i>21</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span>name     = <span class="s">"app"</span></span></div>
+                <div class="ui-diff__ln"><i>22</i><i>22</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span>instance = <span class="s">"app-db"</span></span></div>
+                <div class="ui-diff__ln"><i>23</i><i>23</i><span class="ui-diff__code" data-i="0">}</span></div>
+                <div class="ui-diff__ln"><i>24</i><i>24</i><span class="ui-diff__code" data-i="0"></span></div>
+                <div class="ui-diff__ln"><i>25</i><i>25</i><span class="ui-diff__code" data-i="0"><span class="k">resource</span> <span class="s">"google_sql_user"</span> <span class="s">"app"</span> {</span></div>
+                <div class="ui-diff__ln"><i>26</i><i>26</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span>name     = <span class="s">"app"</span></span></div>
+                <div class="ui-diff__ln"><i>27</i><i>27</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span>instance = <span class="s">"app-db"</span></span></div>
+                <div class="ui-diff__ln"><i>28</i><i>28</i><span class="ui-diff__code" data-i="0">}</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="checks" style="--hm: 2" aria-labelledby="checks-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="checks-h">Checks before every Terraform merge. <span class="muted">Built at Prolific and run in GitHub Actions.</span></h2>
+      </div>
+      <div class="grid">
+          <article class="card card--row card--open span-6 m-nolift" id="merge-gate">
+          <h3>Gates Terraform merges on risk</h3>
+          <p>Claude scores each plan for downtime, blast radius and security. Medium or high risk waits for the platform team.</p>
+          <div class="panel">
+            <div class="stage"><div class="at-rise fit" style="--fit-max:340px;--ax:max(24px, 50% - 170px);--ay:40px;--ay-sm:24px">
+              <div class="ui ui-panel ui-checks" data-ui="checklist">
+                <div class="ui-checks__head">
+                  <div class="ui-title">Merge checks</div>
+                  <span class="ui-spacer"></span>
+                  <div class="ui-meta" data-checks-count>4 of 5</div>
+                </div>
+                <div class="ui-checks__bar"><i data-checks-bar style="--k:0.8"></i></div>
+                <ul class="ui-checks__list">
+                  <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Terraform plan in Actions</span></li>
+                  <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Checkov: 110 passed</span></li>
+                  <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">No delete or replace</span></li>
+                  <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Claude risk: medium</span></li>
+                  <li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Platform team approval</span></li>
+                </ul>
+              </div>
+            </div></div>
+          </div>
+        </article>
+          <article class="card card--row card--open span-6 m-nolift" id="checkov">
+            <h3>Checks every plan against Checkov policies</h3>
+            <p>A custom Python suite checks GCP labels, deletion protection and high availability on every pull request in GitHub Actions.</p>
+            <div class="panel">
+              <div class="stage"><div class="at-rise fit" style="--fit-max:440px;--ax:max(24px, 50% - 220px);--ay:40px;--ay-sm:24px">
+                <div class="ui ui-panel ui-term" data-ui="terminal-run">
+                  <div class="ui-term__head">
+                    <span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                    <span class="ui-term__title">infra/gcp</span>
+                    <span class="ui-meta">zsh</span>
+                    <span class="ui-spacer"></span>
+                    <span class="ui-chip ui-chip--plain ui-term__branch"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="3.5" r="1.5"/><circle cx="5" cy="12.5" r="1.5"/><circle cx="11" cy="5.5" r="1.5"/><path d="M5 5v6M11 7c0 2.6-6 1.8-6 4"/></svg>main</span>
+                  </div>
+                  <div class="ui-term__screen" data-term-screen>
+                    <div class="ui-term__track" data-term-track>
+                      <div class="ui-term__ln ui-term__cmd"><span class="ui-term__cwd">~/<span class="ui-term__up">infra/</span>gcp</span><span class="ui-term__sig">$</span><span class="ui-term__typed" data-term-cmd>checkov -d infra</span></div>
+                      <div class="ui-term__ln ui-term__meter" data-term-out data-term-meter><span class="ui-term__bar" style="--p:1"><i></i></span><span class="ui-term__count" data-term-count>4 of 4 policies</span></div>
+                      <div class="ui-term__ln ui-term__log" data-term-out data-term-step><svg class="ui-term__tick" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg><span class="ui-term__path">policies/labels.py</span><span class="ui-term__n">61 checks</span><span class="ui-term__t">212ms</span></div>
+                      <div class="ui-term__ln ui-term__log" data-term-out data-term-step><svg class="ui-term__tick" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg><span class="ui-term__path">policies/deletion.py</span><span class="ui-term__n">23 checks</span><span class="ui-term__t">97ms</span></div>
+                      <div class="ui-term__ln ui-term__log" data-term-out data-term-step><svg class="ui-term__tick" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg><span class="ui-term__path">policies/ha.py</span><span class="ui-term__n">17 checks</span><span class="ui-term__t">88ms</span></div>
+                      <div class="ui-term__ln ui-term__log" data-term-out data-term-step><svg class="ui-term__tick" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg><span class="ui-term__path">policies/destroy.py</span><span class="ui-term__n">9 checks</span><span class="ui-term__t">64ms</span></div>
+                      <div class="ui-term__ln ui-term__gap" data-term-out aria-hidden="true"></div>
+                      <div class="ui-term__ln ui-term__sum" data-term-out><span class="ui-term__key">Passed</span><span class="ui-term__val">110 checks</span><span class="ui-term__dim">(110)</span></div>
+                      <div class="ui-term__ln ui-term__sum" data-term-out><span class="ui-term__key">Failed</span><span class="ui-term__val">0 checks</span><span class="ui-term__dim">(110)</span></div>
+                      <div class="ui-term__ln ui-term__done" data-term-out data-term-done><span class="ui-term__ok"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 8.3 2.4 2.4 4.6-5"/></svg></span><b>Done</b><span class="ui-term__dim">in 0.46s</span></div>
+                      <div class="ui-term__ln ui-term__cmd" data-term-next><span class="ui-term__cwd">~/<span class="ui-term__up">infra/</span>gcp</span><span class="ui-term__sig">$</span><span class="ui-term__typed"></span><i class="ui-term__caret" aria-hidden="true"></i></div>
+                    </div>
+                  </div>
+                </div>
+              </div></div>
+            </div>
+          </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section statement" id="background" data-moment="word-highlight" aria-label="Background">
+    <div class="wrap">
+      <p class="t-label">Background</p>
+      <p class="mo-wh__text">I started out fixing laptops and printers at an agricultural college, ran its servers, network and Azure tenant for seven years, then moved to <strong>Google Cloud</strong> full time.</p>
+    </div>
+  </section>
+
+  <section class="section" id="delivery" style="--hm: 2" aria-labelledby="delivery-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="delivery-h">Self-service delivery on GKE. <span class="muted">Teams ship through the paths the platform team approves.</span></h2>
+      </div>
+      <div class="grid">
+          <article class="card card--row card--open span-6 m-nolift" id="kyverno">
+            <h3>Limits Crossplane to approved claims</h3>
+            <p>Kyverno policies stop teams creating raw cloud resources, so Cloud SQL and Pub/Sub come through the self-service claims.</p>
+            <div class="panel">
+              <div class="stage stage--fade-b"><div class="at-right to-edge" style="--ax:32px;--ay:40px;--ay-sm:24px">
+                <div class="ui ui-panel ui-toggles" data-ui="toggles">
+                  <div class="ui-head">
+                    <svg class="ui-icon ui-toggles__ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.8 13 4v3.6c0 3-2.1 5.4-5 6.6-2.9-1.2-5-3.6-5-6.6V4z"/><path d="m5.8 8 1.6 1.6 3-3.2"/></svg>
+                    <div class="ui-title">What teams may create</div>
+                    <span class="ui-spacer"></span>
+                    <div class="ui-meta" data-tg-count>3 of 5 on</div>
+                  </div>
+                  <ul class="ui-toggles__list">
+                    <li class="ui-tg"><span class="ui-tg__text"><span class="ui-tg__label">Cloud SQL by claim</span><span class="ui-tg__sub">Platform composition</span></span><button class="ui-switch is-on" type="button" role="switch" aria-checked="true" aria-label="Cloud SQL by claim" tabindex="-1"><i></i></button></li>
+                    <li class="ui-tg"><span class="ui-tg__text"><span class="ui-tg__label">Pub/Sub by claim</span><span class="ui-tg__sub">Topics and subscriptions</span></span><button class="ui-switch is-on" type="button" role="switch" aria-checked="true" aria-label="Pub/Sub by claim" tabindex="-1"><i></i></button></li>
+                    <li class="ui-tg"><span class="ui-tg__text"><span class="ui-tg__label">Raw DatabaseInstance</span><span class="ui-tg__sub">Blocked by Kyverno</span></span><button class="ui-switch" type="button" role="switch" aria-checked="false" aria-label="Raw DatabaseInstance" tabindex="-1"><i></i></button></li>
+                    <li class="ui-tg"><span class="ui-tg__text"><span class="ui-tg__label">Buckets by claim</span><span class="ui-tg__sub">Labels added for you</span></span><button class="ui-switch is-on" type="button" role="switch" aria-checked="true" aria-label="Buckets by claim" tabindex="-1"><i></i></button></li>
+                    <li class="ui-tg"><span class="ui-tg__text"><span class="ui-tg__label">Raw Bucket</span><span class="ui-tg__sub">Blocked by Kyverno</span></span><button class="ui-switch" type="button" role="switch" aria-checked="false" aria-label="Raw Bucket" tabindex="-1"><i></i></button></li>
+                  </ul>
+                </div>
+              </div></div>
+            </div>
+          </article>
+          <article class="card card--row card--open span-6 m-nolift" id="argocd">
+          <h3>Routes services through ArgoCD</h3>
+          <p>ApplicationSets and Helm values files decide which GKE cluster each microservice runs on.</p>
+          <div class="panel">
+            <div class="stage"><div class="at-rise fit" style="--fit-max:440px;--ax:max(24px, 50% - 220px);--ay:40px;--ay-sm:24px">
+              <div class="ui ui-panel ui-pipe" data-ui="pipeline-board">
+                <div class="ui-pipe__head">
+                  <svg class="ui-icon ui-pipe__branch" viewBox="0 0 16 16" aria-hidden="true"><circle cx="4.5" cy="3.5" r="1.5"/><circle cx="4.5" cy="12.5" r="1.5"/><circle cx="11.5" cy="5" r="1.5"/><path d="M4.5 5v6M11.5 6.5c0 2.6-2.2 3.6-5.6 4.6"/></svg>
+                  <span class="ui-pipe__repo">platform/apps</span><i class="ui-pipe__slash">/</i><code class="ui-pipe__ref">main</code>
+                  <span class="ui-pipe__run">sync</span>
+                  <span class="ui-spacer"></span>
+                  <span class="ui-pipe__total"><svg class="ui-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8.5" r="5.5"/><path d="M8 5.5v3l2 1.25M6.5 1.75h3"/></svg><span data-pipe-total>54s</span></span>
+                  <span class="ui-chip ui-chip--ink ui-chip--live ui-pipe__chip" data-pipe-chip data-done="Healthy">Syncing</span>
+                </div>
+                <div class="ui-pipe__commit">
+                  <span class="ui-avatar" data-tone="3">AP</span>
+                  <span class="ui-pipe__msg">Route billing-api to prod-eu</span>
+                  <code class="ui-pipe__sha">7c41d0b</code>
+                  <button class="ui-btn ui-btn--ghost ui-btn--sm ui-pipe__btn" type="button" tabindex="-1" data-pipe-btn data-done="Re-sync">Cancel</button>
+                </div>
+                <ol class="ui-pipe__steps">
+                  <li class="ui-pipe__step is-done" data-step="fetch"><span class="ui-pipe__ico"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-pipe__name"><span class="ui-pipe__tool" aria-hidden="true"><img data-icon="git" src="assets/icons/git.svg" alt=""></span><span class="ui-pipe__nm">Fetch</span></span><code class="ui-pipe__cmd">git ls-remote</code><span class="ui-pipe__time" data-time>2s</span><span class="ui-pipe__bar"><i></i></span></li>
+                  <li class="ui-pipe__step is-done" data-step="render"><span class="ui-pipe__ico"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-pipe__name"><span class="ui-pipe__tool" aria-hidden="true"><img data-icon="helm" src="assets/icons/helm.svg" alt=""></span><span class="ui-pipe__nm">Render</span></span><code class="ui-pipe__cmd">helm template</code><span class="ui-pipe__time" data-time>6s</span><span class="ui-pipe__bar"><i></i></span></li>
+                  <li class="ui-pipe__step is-run" data-step="sync" style="--k:0.6"><span class="ui-pipe__ico"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-pipe__name"><span class="ui-pipe__tool" aria-hidden="true"><img data-icon="argo" src="assets/icons/argo.svg" alt=""></span><span class="ui-pipe__nm">Sync</span></span><code class="ui-pipe__cmd">argocd app sync</code><span class="ui-pipe__time" data-time="31s">18s</span><span class="ui-pipe__bar"><i></i></span></li>
+                  <li class="ui-pipe__step" data-step="health"><span class="ui-pipe__ico"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-pipe__name"><span class="ui-pipe__tool" aria-hidden="true"><img data-icon="kubernetes" src="assets/icons/kubernetes.svg" alt=""></span><span class="ui-pipe__nm">Health</span></span><code class="ui-pipe__cmd">rollout status</code><span class="ui-pipe__time" data-time="15s">Queued</span><span class="ui-pipe__bar"><i></i></span></li>
+                </ol>
+                <div class="ui-pipe__log" aria-hidden="true">
+                  <span class="ui-pipe__line" data-step="fetch"><b>$</b>git ls-remote platform/apps main</span>
+                  <span class="ui-pipe__line" data-step="fetch">7c41d0b refs/heads/main</span>
+                  <span class="ui-pipe__line" data-step="render"><b>$</b>helm template billing-api -f values-prod-eu.yaml</span>
+                  <span class="ui-pipe__line" data-step="render">rendered 9 manifests</span>
+                  <span class="ui-pipe__line is-on" data-step="sync"><b>$</b>argocd app sync billing-api-prod-eu</span>
+                  <span class="ui-pipe__line is-on" data-step="sync">Deployment billing-api configured</span>
+                  <span class="ui-pipe__line" data-step="health"><b>$</b>kubectl rollout status deploy/billing-api</span>
+                  <span class="ui-pipe__line" data-step="health">3 of 3 replicas available</span>
+                </div>
+              </div>
+            </div></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section" id="experience" style="--hm: 2" aria-labelledby="experience-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5">
+        <div class="section-head">
+          <h2 id="experience-h">Experience, 2012 to now</h2>
+          <p>Five roles at three employers, from desk support to platform engineering.</p>
+        </div>
+        <ul class="rows">
+          <li><span class="rows__name">Cloud Platform Engineer</span><p>Prolific</p><span class="rows__value">2024 to now</span></li>
+          <li><span class="rows__name">GCP Cloud Engineer II</span><p>Rackspace Technology</p><span class="rows__value">2022 to 2024</span></li>
+          <li><span class="rows__name">Head of IT</span><p>Berkshire College of Agriculture</p><span class="rows__value">2021 to 2022</span></li>
+          <li><span class="rows__name">System Administrator</span><p>Berkshire College of Agriculture</p><span class="rows__value">2014 to 2021</span></li>
+          <li><span class="rows__name">IT Support Engineer</span><p>Berkshire College of Agriculture</p><span class="rows__value">2012 to 2014</span></li>
+        </ul>
+      </div>
+      <div class="frame frame--split span-6 start-7" role="img" aria-label="The tools Agnieszka works with: Google Cloud, Terraform, Kubernetes, Argo, Helm, Crossplane, GitHub Actions, Datadog, Claude, Azure, Python and Linux">
+        <div class="stage stage--fade-br"><div class="at-corner wide" style="--w:820px;--ax:40px;--ay:40px">
+          <div class="ui ui-field" data-ui="apps">
+            <svg class="ui-field__lines" aria-hidden="true"></svg>
+            <ul class="ui-field__grid">
+              <li class="ui-field__tile" data-name="Google Cloud"><img data-icon="google-cloud" src="assets/icons/google-cloud.svg" alt=""><span class="ui-field__tag"><i></i>Google Cloud</span></li>
+              <li class="ui-field__tile" data-name="Terraform"><img data-icon="terraform" src="assets/icons/terraform.svg" alt=""><span class="ui-field__tag"><i></i>Terraform</span></li>
+              <li class="ui-field__tile" data-name="Kubernetes"><img data-icon="kubernetes" src="assets/icons/kubernetes.svg" alt=""><span class="ui-field__tag"><i></i>Kubernetes</span></li>
+              <li class="ui-field__tile" data-name="Argo"><img data-icon="argo" src="assets/icons/argo.svg" alt=""><span class="ui-field__tag"><i></i>ArgoCD</span></li>
+              <li class="ui-field__tile" data-name="Helm"><img data-icon="helm" src="assets/icons/helm.svg" alt=""><span class="ui-field__tag"><i></i>Helm</span></li>
+              <li class="ui-field__tile" data-name="Crossplane"><img data-icon="logos:crossplane-icon" src="assets/icons/crossplane-icon.svg" alt=""><span class="ui-field__tag"><i></i>Crossplane</span></li>
+              <li class="ui-field__tile" data-name="GitHub Actions"><img data-icon="github-actions" src="assets/icons/github-actions.svg" alt=""><span class="ui-field__tag"><i></i>GitHub Actions</span></li>
+              <li class="ui-field__hub"><span class="ui-agent" aria-hidden="true"></span></li>
+              <li class="ui-field__tile" data-name="Datadog"><img data-icon="datadog" src="assets/icons/datadog.svg" alt=""><span class="ui-field__tag"><i></i>Datadog</span></li>
+              <li class="ui-field__tile" data-name="Claude"><img data-icon="claude" src="assets/icons/claude.svg" alt=""><span class="ui-field__tag"><i></i>Claude</span></li>
+              <li class="ui-field__tile" data-name="Azure"><img data-icon="azure" src="assets/icons/azure.svg" alt=""><span class="ui-field__tag"><i></i>Azure</span></li>
+              <li class="ui-field__tile" data-name="Python"><img data-icon="python" src="assets/icons/python.svg" alt=""><span class="ui-field__tag"><i></i>Python</span></li>
+              <li class="ui-field__tile" data-name="Linux"><img data-icon="linux-tux" src="assets/icons/linux-tux.svg" alt=""><span class="ui-field__tag"><i></i>Linux</span></li>
+              <li class="ui-field__tile" data-name="GitHub"><img data-icon="github" src="assets/icons/github.svg" alt=""><span class="ui-field__tag"><i></i>GitHub</span></li>
+              <li class="ui-field__tile" data-name="Claude Code"><img data-icon="claude-code" src="assets/icons/claude-code.svg" alt=""><span class="ui-field__tag"><i></i>Claude Code</span></li>
+            </ul>
+          </div>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="certifications" aria-labelledby="certifications-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5">
+        <div class="section-head">
+          <h2 id="certifications-h">Cloud and Kubernetes certifications</h2>
+          <p>Taken alongside the work, 2020 to now. Before that, a bachelor&rsquo;s degree in mathematics and informatics in Poland, 2002 to 2005.</p>
+        </div>
+      </div>
+      <div class="frame frame--split span-6 start-7" role="img" aria-label="Certifications by vendor: Google Cloud, the Linux Foundation, HashiCorp and Microsoft">
+        <div class="stage stage--fade-b"><div class="at-corner fit" style="--fit-max:460px;--ax:max(32px, 50% - 230px);--ay:48px;--ay-sm:24px">
+          <div class="ui ui-panel ui-apps" data-ui="integrations">
+            <div class="ui-head">
+              <div class="ui-title">Certifications</div>
+              <span class="ui-spacer"></span>
+              <div class="ui-meta">4 vendors</div>
+            </div>
+            <ul class="ui-apps__list">
+                <li class="ui-app is-on">
+                  <span class="ui-logo ui-logo--sm"><img data-icon="google-cloud" src="assets/icons/google-cloud.svg" alt=""></span>
+                  <span class="ui-app__text"><span class="ui-app__name">Google Cloud</span><span class="ui-app__sub">ACE, PCA, PCNE</span></span>
+                  <span class="ui-app__state"><span class="ui-chip ui-app__on">2022 to now</span></span>
+                </li>
+                <li class="ui-app is-on">
+                  <span class="ui-logo ui-logo--sm"><img data-icon="kubernetes" src="assets/icons/kubernetes.svg" alt=""></span>
+                  <span class="ui-app__text"><span class="ui-app__name">The Linux Foundation</span><span class="ui-app__sub">KCNA, CKA, CKAD</span></span>
+                  <span class="ui-app__state"><span class="ui-chip ui-app__on">2025 to now</span></span>
+                </li>
+                <li class="ui-app is-on">
+                  <span class="ui-logo ui-logo--sm"><img data-icon="terraform" src="assets/icons/terraform.svg" alt=""></span>
+                  <span class="ui-app__text"><span class="ui-app__name">HashiCorp</span><span class="ui-app__sub">Terraform Associate (002)</span></span>
+                  <span class="ui-app__state"><span class="ui-chip ui-app__on">2022</span></span>
+                </li>
+                <li class="ui-app is-on">
+                  <span class="ui-logo ui-logo--sm"><img data-icon="azure" src="assets/icons/azure.svg" alt=""></span>
+                  <span class="ui-app__text"><span class="ui-app__name">Microsoft</span><span class="ui-app__sub">AZ-900, AZ-104, AZ-500, SC-300, SC-900</span></span>
+                  <span class="ui-app__state"><span class="ui-chip ui-app__on">2020 to 2022</span></span>
+                </li>
+            </ul>
+          </div>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--word">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Talk to Agnieszka about platform work</h2><p class="t-lead">Send a role, a project or a question.</p></div>
+        <a class="btn btn--primary" href="mailto:agi.pasieka@outlook.com">Email Agnieszka<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="footer__mark" href="#top">Agnieszka Pasieka</a>
+          <p class="footer__lede">Cloud platform engineer on Google Cloud, Terraform and Kubernetes.</p>
+        </div>
+        <div class="span-2 start-9 footer__col"><h3>This page</h3><ul><li><a href="#checks">Checks</a></li><li><a href="#delivery">Delivery</a></li><li><a href="#experience">Experience</a></li><li><a href="#certifications">Certifications</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Elsewhere</h3><ul><li><a href="index.html">CV</a></li><li><a href="https://github.com/agapasieka" rel="noopener">GitHub</a></li><li><a href="https://linkedin.com/in/agnieszka-pasieka-47572337" rel="noopener">LinkedIn</a></li><li><a href="https://agnieszkapasieka.medium.com" rel="noopener">Medium</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Agnieszka Pasieka</span>
+        <span class="t-small">Product names and logos are trademarks of their owners</span>
+      </div>
+    </div>
+  </div>
+</footer>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>
